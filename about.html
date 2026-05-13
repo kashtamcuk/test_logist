@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про компанію | МПП «ТРЕЙД»</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome для іконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Основні стилі -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Шапка сайту (Оновлена для роботи авторизації) -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="image/logo-icon.png" alt="Логотип" class="logo-img">
+                <div class="logo-text">
+                    <span class="brand">МПП «ТРЕЙД»</span>
+                    <span class="slogan">НАДІЙНИЙ ПАРТНЕР У ЛОГІСТИЦІ</span>
+                </div>
+            </div>
+            <nav>
+                <a href="index.html">ГОЛОВНА</a>
+                <a href="services.html">ПОСЛУГИ</a>
+                <a href="prices.html">ПРАЙС</a>
+                <a href="about.html" class="active">ПРО КОМПАНІЮ</a>
+                <a href="contacts.html">КОНТАКТИ</a>
+            </nav>
+            <div class="header-right">
+                <a href="tel:+380671234567" class="phone"><i class="fas fa-phone"></i> +38 (067) 123 45 67</a>
+                
+                <!-- Блок входу/виходу (ідентифікатори мають збігатися з main.js) -->
+                <button class="btn-login" id="loginHeaderBtn" onclick="openLogin()">
+                    <i class="fas fa-user"></i> ВХІД
+                </button>
+                <button class="btn-logout" id="logoutBtn" onclick="handleLogout()" style="display: none;">
+                    <i class="fas fa-sign-out-alt"></i> ВИХІД
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero-секція сторінки Про компанію -->
+    <section class="about-hero">
+        <div class="container">
+            <h1>МПП «ТРЕЙД» — Експерти у логістиці</h1>
+            <p>Понад 10 років забезпечуємо надійні перевезення по всій Україні та Європі</p>
+        </div>
+    </section>
+
+    <!-- Основний контент -->
+    <section class="about-content">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Наша історія та цінності</h2>
+                    <p>МПП «ТРЕЙД» було засноване з метою створення прозорого та швидкого сервісу вантажних перевезень. Ми починали з одного автомобіля, а сьогодні наш автопарк налічує десятки одиниць сучасної техніки.</p>
+                    <p>Ми віримо, що логістика — це не просто доставка вантажу, а побудова довіри між бізнесом та клієнтом.</p>
+                    
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <span class="stat-num">500+</span>
+                            <span class="stat-desc">Задоволених клієнтів</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">10+</span>
+                            <span class="stat-desc">Років досвіду</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">1млн+</span>
+                            <span class="stat-desc">Кілометрів щороку</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <!-- Виправлено шлях до картинки та додано стилі -->
+                    <img src="images/truck.png" alt="Наш транспорт" style="width:100%; border-radius:15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Переваги -->
+    <section class="advantages-section">
+        <div class="container">
+            <h2 style="text-align: center; color: #002147; margin-bottom: 40px;">Чому обирають нас?</h2>
+            <div class="adv-grid">
+                <div class="adv-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Безпека</h3>
+                    <p>Ваш вантаж застрахований та під постійним наглядом GPS-моніторингу.</p>
+                </div>
+                <div class="adv-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Пунктуальність</h3>
+                    <p>Ми чітко дотримуємося графіків доставки, бо цінуємо ваш час.</p>
+                </div>
+                <div class="adv-card">
+                    <i class="fas fa-user-tie"></i>
+                    <h3>Професіоналізм</h3>
+                    <p>Наші водії та логісти — фахівці з багаторічним стажем.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальне вікно (необхідне на кожній сторінці для роботи авторизації) -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeLogin()">&times;</span>
+            <div class="modal-icon"><i class="fas fa-user-lock"></i></div>
+            <h2>Авторизація</h2>
+            <p>Увійдіть в систему МПП «ТРЕЙД»</p>
+            <form id="loginForm">
+                <input type="email" id="email" placeholder="Ваш Email" required>
+                <input type="password" id="password" placeholder="Пароль" required>
+                <button type="submit" class="btn-submit-modal">УВІЙТИ В АКАУНТ</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Підвал -->
+    <footer>
+        <div class="container" style="text-align: center; padding: 20px 0;">
+            <p>&copy; 2026 МПП «ТРЕЙД». Дипломний проєкт студента Мар'яна.</p>
+        </div>
+    </footer>
+
+    <!-- Підключення універсального скрипта -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

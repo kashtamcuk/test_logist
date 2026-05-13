@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Послуги | МПП «ТРЕЙД»</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Твої стилі -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Шапка сайту -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="imags/logo-icon.png" alt="Логотип" class="logo-img">
+                <div class="logo-text">
+                    <span class="brand">МПП «ТРЕЙД»</span>
+                    <span class="slogan">НАДІЙНИЙ ПАРТНЕР У ЛОГІСТИЦІ</span>
+                </div>
+            </div>
+            <nav>
+                <a href="index.html">ГОЛОВНА</a>
+                <a href="services.html" class="active">ПОСЛУГИ</a>
+                <a href="prices.html">ПРАЙС</a>
+                <a href="about.html">ПРО КОМПАНІЮ</a>
+                <a href="contacts.html">КОНТАКТИ</a>
+            </nav>
+            <div class="header-right">
+                <a href="tel:+380671234567" class="phone"><i class="fas fa-phone"></i> +38 (067) 123 45 67</a>
+                
+                <!-- Блок авторизації (динамічний) -->
+                <button class="btn-login" id="loginHeaderBtn" onclick="openLogin()">
+                    <i class="fas fa-user"></i> ВХІД
+                </button>
+                <button class="btn-logout" id="logoutBtn" onclick="handleLogout()" style="display: none;">
+                    <i class="fas fa-sign-out-alt"></i> ВИХІД
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero-секція послуг -->
+    <section class="services-hero">
+        <div class="container">
+            <h1>Наші логістичні рішення</h1>
+            <p>Комплексний підхід до перевезення вантажів будь-якої складності</p>
+        </div>
+    </section>
+
+    <!-- Список послуг -->
+    <section class="services-list">
+        <div class="container">
+            
+            <!-- Послуга 1 -->
+            <div class="service-detail-card">
+                <div class="service-icon-box"><i class="fas fa-truck-moving"></i></div>
+                <div class="service-info">
+                    <h2>Внутрішні перевезення по Україні</h2>
+                    <p>Доставляємо вантажі у будь-яку точку України. Використовуємо оптимальні маршрути для скорочення термінів та вартості доставки.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Подача авто протягом 24 годин</li>
+                        <li><i class="fas fa-check"></i> Моніторинг вантажу 24/7</li>
+                        <li><i class="fas fa-check"></i> Страхування відповідальності</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Послуга 2 (Реверс - іконка справа) -->
+            <div class="service-detail-card reverse">
+                <div class="service-info">
+                    <h2>Міжнародні вантажоперевезення</h2>
+                    <p>Регулярні рейси до країн Європи та СНД. Повний супровід та допомога в оформленні необхідних документів для перетину кордону.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Досвідчені водії-міжнародники</li>
+                        <li><i class="fas fa-check"></i> Робота з TIR та CMR</li>
+                        <li><i class="fas fa-check"></i> Власний митний брокер</li>
+                    </ul>
+                </div>
+                <div class="service-icon-box"><i class="fas fa-globe-europe"></i></div>
+            </div>
+
+            <!-- Послуга 3 -->
+            <div class="service-detail-card">
+                <div class="service-icon-box"><i class="fas fa-boxes"></i></div>
+                <div class="service-info">
+                    <h2>Збірні вантажі (LTL)</h2>
+                    <p>Ідеальне рішення для малого бізнесу. Платіть тільки за те місце, яке займає ваш вантаж у машині.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Консолідація на складах</li>
+                        <li><i class="fas fa-check"></i> Регулярні відправки</li>
+                        <li><i class="fas fa-check"></i> Економія до 40% на логістиці</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Модальне вікно входу -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeLogin()">&times;</span>
+            <div class="modal-icon"><i class="fas fa-user-lock"></i></div>
+            <h2>Авторизація</h2>
+            <form id="loginForm">
+                <input type="email" id="email" placeholder="Ваш Email" required>
+                <input type="password" id="password" placeholder="Пароль" required>
+                <button type="submit" class="btn-submit-modal">УВІЙТИ В АКАУНТ</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Підвал -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 МПП «ТРЕЙД». Дипломний проєкт студента Мар'яна.</p>
+        </div>
+    </footer>
+
+    <!-- Основний JS файл (має бути в папці js) -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

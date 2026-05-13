@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прайс-лист | МПП «ТРЕЙД»</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome для іконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Основні стилі -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Шапка сайту -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="imges/logo-icon.png" alt="Логотип" class="logo-img">
+                <div class="logo-text">
+                    <span class="brand">МПП «ТРЕЙД»</span>
+                    <span class="slogan">НАДІЙНИЙ ПАРТНЕР У ЛОГІСТИЦІ</span>
+                </div>
+            </div>
+            <nav>
+                <a href="index.html">ГОЛОВНА</a>
+                <a href="services.html">ПОСЛУГИ</a>
+                <a href="prices.html" class="active">ПРАЙС</a>
+                <a href="about.html">ПРО КОМПАНІЮ</a>
+                <a href="contacts.html">КОНТАКТИ</a>
+            </nav>
+
+            <div class="header-right">
+                <a href="tel:+380671234567" class="phone"><i class="fas fa-phone"></i> +38 (067) 123 45 67</a>
+                
+                <!-- Блок входу/виходу (ідентифікатори для main.js) -->
+                <button class="btn-login" id="loginHeaderBtn" onclick="openLogin()">
+                    <i class="fas fa-user"></i> ВХІД
+                </button>
+                <button class="btn-logout" id="logoutBtn" onclick="handleLogout()" style="display: none;">
+                    <i class="fas fa-sign-out-alt"></i> ВИХІД
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основна секція з цінами -->
+    <section class="prices-page">
+        <div class="container">
+            <div class="prices-header">
+                <h1>Тарифи на перевезення</h1>
+                <p>Актуальні ціни на логістичні послуги станом на 2026 рік</p>
+            </div>
+
+            <table class="price-table">
+                <thead>
+                    <tr>
+                        <th>Тип послуги</th>
+                        <th>Одиниця виміру</th>
+                        <th>Вартість (від)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><i class="fas fa-truck"></i> Вантажні перевезення по Україні</td>
+                        <td>км</td>
+                        <td>25 грн</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fas fa-globe-europe"></i> Міжнародні рейси (Європа)</td>
+                        <td>км</td>
+                        <td>45 грн</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fas fa-box-open"></i> Доставка збірних вантажів</td>
+                        <td>кг</td>
+                        <td>12 грн</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fas fa-warehouse"></i> Складське зберігання</td>
+                        <td>доба</td>
+                        <td>150 грн</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fas fa-file-invoice-dollar"></i> Митне оформлення</td>
+                        <td>декларація</td>
+                        <td>2500 грн</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="price-info">
+                <p><i class="fas fa-info-circle"></i> Увага: Кінцева вартість розраховується індивідуально залежно від типу вантажу та терміновості. Скористайтеся <a href="index.html#calc">калькулятором</a> для попереднього розрахунку.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальне вікно (необхідно для роботи входу на цій сторінці) -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeLogin()">&times;</span>
+            <div class="modal-icon"><i class="fas fa-user-lock"></i></div>
+            <h2>Авторизація</h2>
+            <form id="loginForm">
+                <input type="email" id="email" placeholder="Ваш Email" required>
+                <input type="password" id="password" placeholder="Пароль" required>
+                <button type="submit" class="btn-submit-modal">УВІЙТИ В АКАУНТ</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Підвал -->
+    <footer>
+        <div class="container" style="text-align: center; padding: 20px 0;">
+            <p>&copy; 2026 МПП «ТРЕЙД». Всі права захищені. Дипломний проєкт студента Мар'яна.</p>
+        </div>
+    </footer>
+
+    <!-- Підключення основного JS файлу -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
